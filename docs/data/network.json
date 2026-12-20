@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T12:28:16.453923+00:00",
+  "generated_at": "2026-12-20T12:28:46.430653+00:00",
   "source": "local-qubitcoin-node",
   "publishing_interval_seconds": 60,
-  "block": 121636,
+  "block": 121637,
   "latest_indexed_block": 121635,
   "scanner_indexed_block": 121635,
-  "difficulty": 1072802.452733537,
-  "network_hashps": 8372883442548.237,
+  "difficulty": 1059957.380316803,
+  "network_hashps": 8388352398132.813,
   "tx_count": 0,
   "pooledtx": 0
 }
